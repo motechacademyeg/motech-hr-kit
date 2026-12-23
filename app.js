@@ -214,10 +214,11 @@ function showErrors(errors) {
 
 function currentData() {
   const template = findTemplate(state.templateId);
-  const values = valuesFor(template.id);
+  const saved = valuesFor(template.id);
   const data = {};
   for (const field of template.fields) {
-    data[field.key] = values[field.key] ?? '';
+    const control = document.getElementById(`f-${field.key}`);
+    data[field.key] = control ? control.value : (saved[field.key] ?? '');
   }
   return data;
 }
