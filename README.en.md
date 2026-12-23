@@ -80,6 +80,8 @@ Issues and suggestions are welcome. Run `node --test` before sending a pull requ
 - Multiple company profiles.
 - Import employee data from CSV.
 
+**All tools in one place:** [Mo Tech tools hub](https://motechacademyeg.github.io/motech-tools/)
+
 ---
 
 Part of the [Mo Tech tools program](https://github.com/motechacademyeg) — free, open-source tools built for Arabic-speaking developers and content people.
