@@ -1,0 +1,13 @@
+{
+  "name": "motech-hr-kit",
+  "version": "1.0.0",
+  "description": "Arabic HR document generator — offer letters, experience certificates, warnings, handover receipts and job descriptions, with amounts written in Arabic words.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Mo Tech",
+  "scripts": {
+    "test": "node --test",
+    "start": "python3 -m http.server 8080"
+  },
+  "files": ["index.html", "app.js", "render.js", "templates.js", "README.md", "README.en.md", "LICENSE"]
+}
